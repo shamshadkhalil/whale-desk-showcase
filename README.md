@@ -110,10 +110,10 @@ Screenshots live in the [`/screenshots`](screenshots) folder and will appear her
 
 Built by **Shamshad Khalil**.
 
-- Email: _add email here_
-- LinkedIn: _add profile link here_
-- Upwork / Fiverr: _add profile link here_
-- Website: _add portfolio link here_
+- Email: [hello@shamshadkhalil.dev](mailto:hello@shamshadkhalil.dev)
+- Website: [shamshadkhalil.dev](https://shamshadkhalil.dev)
+- LinkedIn: [linkedin.com/in/shamshad-khalil-7446b1142](https://www.linkedin.com/in/shamshad-khalil-7446b1142/)
+- GitHub: [@shamshadkhalil](https://github.com/shamshadkhalil)
 
 ## License
 
